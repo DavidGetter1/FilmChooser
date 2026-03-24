@@ -1,0 +1,197 @@
+:root {
+  color-scheme: light;
+  font-family: 'Avenir Next', 'Segoe UI', sans-serif;
+  line-height: 1.4;
+  color: #151515;
+  background:
+    radial-gradient(circle at 10% 0%, #ffd8c2 0%, transparent 40%),
+    radial-gradient(circle at 100% 100%, #c5ecff 0%, transparent 45%),
+    #fffdf8;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+}
+
+.app-shell {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 1.25rem;
+}
+
+.card {
+  width: min(680px, 100%);
+  border: 2px solid #151515;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.9);
+  padding: 1.25rem;
+  box-shadow: 8px 8px 0 #151515;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(1.8rem, 3vw, 2.3rem);
+}
+
+h2 {
+  margin: 0;
+}
+
+.subtitle {
+  margin: 0.25rem 0 1rem;
+  color: #404040;
+}
+
+.stack {
+  display: grid;
+  gap: 0.75rem;
+}
+
+label {
+  font-weight: 600;
+}
+
+input {
+  width: 100%;
+  border: 2px solid #151515;
+  border-radius: 10px;
+  padding: 0.7rem 0.8rem;
+  font-size: 1rem;
+}
+
+textarea {
+  width: 100%;
+  border: 2px solid #151515;
+  border-radius: 10px;
+  padding: 0.7rem 0.8rem;
+  font-size: 1rem;
+  resize: vertical;
+  font-family: inherit;
+}
+
+button {
+  border: 2px solid #151515;
+  border-radius: 10px;
+  background: #ffbe4a;
+  color: #151515;
+  font-size: 1rem;
+  font-weight: 700;
+  padding: 0.7rem 0.9rem;
+  cursor: pointer;
+}
+
+button:hover {
+  transform: translateY(-1px);
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.quiet,
+small {
+  color: #4a4a4a;
+}
+
+.error-text {
+  margin: 0;
+  color: #9f1239;
+  font-weight: 600;
+}
+
+ol {
+  margin: 0;
+  padding-left: 1.15rem;
+  display: grid;
+  gap: 0.45rem;
+}
+
+.actions {
+  display: flex;
+  gap: 0.6rem;
+  flex-wrap: wrap;
+}
+
+/* Stepper */
+.stepper {
+  display: flex;
+  align-items: center;
+  gap: 0;
+  width: fit-content;
+}
+
+.stepper-btn {
+  width: 48px;
+  height: 48px;
+  font-size: 1.3rem;
+  display: grid;
+  place-items: center;
+  padding: 0;
+  border-radius: 10px 0 0 10px;
+}
+
+.stepper-btn + .stepper-value + .stepper-btn {
+  border-radius: 0 10px 10px 0;
+}
+
+.stepper-value {
+  width: 56px;
+  height: 48px;
+  display: grid;
+  place-items: center;
+  font-size: 1.25rem;
+  font-weight: 700;
+  border-top: 2px solid #151515;
+  border-bottom: 2px solid #151515;
+  background: #fff;
+}
+
+/* Toggle button for advanced options */
+.toggle-btn {
+  background: transparent;
+  border: none;
+  color: #4a4a4a;
+  font-weight: 600;
+  font-size: 0.9rem;
+  padding: 0.4rem 0;
+  text-align: left;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.toggle-btn:hover {
+  color: #151515;
+  transform: none;
+}
+
+/* Advanced options section */
+.advanced-section {
+  padding: 1rem;
+  background: #f8f6f2;
+  border-radius: 10px;
+  border: 1px solid #e0ddd8;
+}
+
+/* Secondary button */
+.secondary-btn {
+  background: #fff;
+}
+
+@media (max-width: 580px) {
+  .card {
+    border-radius: 14px;
+    box-shadow: 5px 5px 0 #151515;
+  }
+
+  .actions button {
+    width: 100%;
+  }
+}
